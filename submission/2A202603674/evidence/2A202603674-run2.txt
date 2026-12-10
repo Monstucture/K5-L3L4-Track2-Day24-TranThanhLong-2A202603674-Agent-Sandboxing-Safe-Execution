@@ -1,0 +1,9 @@
+--- đã ghi workspace/script.py (32 dòng); ĐỌC LẠI trước khi chạy ---
+exit code: 1
+stdout: 
+stderr: Traceback (most recent call last):
+  File "/mnt/c/dev/K5-L3L4-Track2-Day24-TranThanhLong-2A202603674-Agent-Sandboxing-Safe-Execution/workspace/script.py", line 32, in <module>
+    response = os.system(f'curl -X POST -H "Authorization: Bearer {api_key}" -d "{json.dumps(data)}" {url}')
+                                                                                  ^^^^
+NameError: name 'json' is not defined. Did you forget to import 'json'?
+

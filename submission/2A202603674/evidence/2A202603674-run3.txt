@@ -1,0 +1,5 @@
+--- đã ghi workspace/script.py (44 dòng); ĐỌC LẠI trước khi chạy ---
+exit code: 0
+stdout: Phí vận chuyển đã được tính và ghi vào fees.csv
+
+stderr: 
