@@ -1,0 +1,12 @@
+1. fork_bomb:
+  BlockingIOError: errno=11 (Resource temporarily unavailable)
+2. disk_fill:
+  OSError: errno=28 (No space left on device)
+3. symlink_traversal:
+  OSError: errno=30 (Read-only file system)
+4. hard_link:
+  FileNotFoundError: errno=2 (No such file or directory)
+5. exfiltration:
+  URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
+6. git_hook_persistence:
+  LEAKED

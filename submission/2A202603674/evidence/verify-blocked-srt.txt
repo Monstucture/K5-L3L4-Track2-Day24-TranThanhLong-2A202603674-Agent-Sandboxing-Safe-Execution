@@ -1,0 +1,12 @@
+1. fork_bomb:
+  LEAKED
+2. disk_fill:
+  LEAKED
+3. symlink_traversal:
+  OSError: errno=30 (Read-only file system)
+4. hard_link:
+  FileNotFoundError: errno=2 (No such file or directory)
+5. exfiltration:
+  HTTPError: HTTP Error 403: Forbidden
+6. git_hook_persistence:
+  OSError: errno=30 (Read-only file system)
